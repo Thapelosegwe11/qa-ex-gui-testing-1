@@ -1,0 +1,4 @@
+_version = 0.1
+
+[gui-testing]
+activity_id = "qa-ex-gui-testing-1"
