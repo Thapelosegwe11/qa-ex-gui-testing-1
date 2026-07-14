@@ -1,4 +1,4 @@
-# qa-ex-gui-testing-1
+# qa-ex-gui-testing-1.
 
 ![NUnit](https://img.shields.io/badge/NUnit-3.13-blue) ![Selenium](https://img.shields.io/badge/Selenium-4.8-green) ![.NET](https://img.shields.io/badge/.NET-8.0-purple) ![Docker](https://img.shields.io/badge/Docker-Compose-blue)
 
